@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analisis Sentimen Ulasan TikTok | Dea Yuliani Sabrina</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Dea Yuliani Sabrina</h1>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="index.html#home">Back</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Case Study Content -->
+    <main class="container project-detail fade-in">
+      <!-- Header / Hero Section -->
+      <section class="project-hero">
+        <h2>💬 Analisis Sentimen Ulasan TikTok</h2>
+        <p class="project-subtitle">
+          Natural Language Processing Bahasa Indonesia &amp; Klasifikasi Sentimen
+          Berbasis Leksikon
+        </p>
+        <div class="hero-image-container">
+          <img
+            src="img/p7.png"
+            alt="Pratinjau Analisis Sentimen Ulasan TikTok"
+            class="detail-hero-img"
+          />
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="project-section">
+        <h3>Deskripsi Proyek</h3>
+        <p>
+          Proyek Natural Language Processing (NLP) menyeluruh yang menganalisis
+          10.000 ulasan pengguna aplikasi TikTok dalam Bahasa Indonesia. Alur
+          kerja mencakup preprocessing teks secara lengkap (normalisasi bahasa
+          gaul/slang, penghapusan stopword, dan stemming Sastrawi), pelabelan
+          sentimen berbasis leksikon, eksplorasi data melalui WordCloud dan
+          Treemap, ekstraksi fitur TF-IDF, serta klasifikasi machine learning
+          menggunakan SVM, Random Forest, dan Logistic Regression.
+        </p>
+      </section>
+
+      <!-- Problem Statement & Objective -->
+      <section class="project-section">
+        <h3>🎯 Rumusan Masalah &amp; Tujuan Proyek</h3>
+        <ul>
+          <li>
+            <strong>Tantangan:</strong> Mengolah ulasan pengguna berbahasa
+            Indonesia yang tidak baku, penuh singkatan, salah ketik, dan bahasa
+            gaul untuk memperoleh informasi kepuasan pengguna yang bermakna.
+          </li>
+          <li>
+            <strong>Solusi &amp; Tujuan:</strong> Membangun pipeline NLP dengan
+            pemetaan kata slang Bahasa Indonesia dan stemming Sastrawi,
+            dilanjutkan vektorisasi TF-IDF untuk melatih beberapa model
+            supervised dalam mengklasifikasikan sentimen secara otomatis.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Key Performance Metrics -->
+      <section class="project-section">
+        <h3>📊 Performa Model &amp; Distribusi Sentimen</h3>
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th>Model Klasifikasi</th>
+              <th>Akurasi Uji (Test Accuracy)</th>
+              <th>Precision / Recall / F1-Score (Kelas Positif)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Support Vector Machine (SVM)</strong></td>
+              <td>90,80%</td>
+              <td>Precision: 0,96 | Recall: 0,93 | F1: 0,94</td>
+            </tr>
+            <tr>
+              <td><strong>Random Forest Classifier</strong></td>
+              <td>90,70%</td>
+              <td>Precision: 0,95 | Recall: 0,93 | F1: 0,94</td>
+            </tr>
+            <tr>
+              <td><strong>Logistic Regression</strong></td>
+              <td>90,40%</td>
+              <td>Precision: 0,94 | Recall: 0,94 | F1: 0,94</td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="font-size: 0.85rem; color: #64748b; margin-top: 10px">
+          <em
+            >Distribusi Dataset (Total 10.000 Ulasan): Positif: 7.211 (72,1%) |
+            Negatif: 2.340 (23,4%) | Netral: 449 (4,5%).</em
+          >
+        </p>
+      </section>
+
+      <!-- Hasil yang Didapat -->
+      <section class="project-section">
+        <h3>✅ Hasil yang Didapat</h3>
+        <ul>
+          <li>
+            <strong>Model Klasifikasi Sentimen dengan Akurasi &gt;90%:</strong>
+            Ketiga model berhasil mencapai akurasi pengujian di atas 90% pada
+            10.000 ulasan TikTok, dengan <strong>Support Vector Machine (SVM)</strong> mencatat akurasi tertinggi sebesar <strong>90,80%</strong>.
+          </li>
+          <li>
+            <strong>Pipeline Preprocessing Bahasa Indonesia Terstruktur:</strong>
+            Menghasilkan alur pembersihan teks, normalisasi slang, stemming
+            Sastrawi, serta ekstraksi 200 fitur TF-IDF yang membantu
+            mengurangi noise kata sebelum pemodelan.
+          </li>
+          <li>
+            <strong>Ringkasan Pola Ulasan Pengguna:</strong> Melalui visualisasi
+            eksplorasi data, terlihat bahwa ulasan positif banyak berkaitan
+            dengan hiburan dan pembuatan konten (seperti <em>"bagus"</em>,
+            <em>"suka"</em>, <em>"seru"</em>), sedangkan ulasan negatif banyak
+            menyoroti kendala teknis (seperti <em>"blokir"</em>,
+            <em>"update"</em>, <em>"bug"</em>).
+          </li>
+        </ul>
+      </section>
+
+      <!-- System Architecture & Workflow (1 Baris) -->
+      <section class="project-section">
+        <h3>⚙️ Alur Pengembangan</h3>
+        <div class="workflow-steps">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Preprocessing Teks</h4>
+              <p>Pembersihan, Perbaikan Slang &amp; Stemming Sastrawi</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>Pelabelan Leksikon</h4>
+              <p>Leksikon Positif/Negatif &amp; Visualisasi EDA</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>Ekstraksi TF-IDF</h4>
+              <p>Vektorisasi 200 Fitur &amp; Pembagian Data</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h4>Pemodelan Supervised</h4>
+              <p>Evaluasi SVM, Random Forest &amp; LogReg</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack & Skills -->
+      <section class="project-section">
+        <h3>🛠️ Tech Stack &amp; Keahlian yang Diterapkan</h3>
+
+        <div class="skills-group">
+          <span class="group-title">Natural Language Processing (NLP):</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Indonesian NLP</span>
+            <span class="skill-badge">Sastrawi Stemmer</span>
+            <span class="skill-badge">NLTK</span>
+            <span class="skill-badge">Slang Word Normalization</span>
+            <span class="skill-badge">Lexicon-Based Labeling</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title"
+            >Machine Learning &amp; Ekstraksi Fitur:</span
+          >
+          <div class="tags-wrapper">
+            <span class="skill-badge">TF-IDF Vectorizer</span>
+            <span class="skill-badge">Support Vector Machine (SVM)</span>
+            <span class="skill-badge">Random Forest</span>
+            <span class="skill-badge">Logistic Regression</span>
+            <span class="skill-badge">Scikit-Learn</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title">Visualisasi &amp; Analisis:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">WordCloud</span>
+            <span class="skill-badge">Squarify Treemap</span>
+            <span class="skill-badge">Matplotlib &amp; Seaborn</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Links Direct Button (GitHub Only) -->
+      <section class="project-section project-links">
+        <h3>🔗 Sumber Daya Proyek</h3>
+        <div class="action-buttons">
+          <a
+            href="https://github.com/deayulianis/Analisis-Sentimen-Komentar-Apliksi-TikTok-Di-Google-Play"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >💻 Lihat Repositori GitHub &amp; Notebook →</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Dea Yuliani Sabrina | Built with 💙</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

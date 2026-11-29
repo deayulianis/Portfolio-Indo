@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aplikasi Smart Skincare | Dea Yuliani Sabrina</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Dea Yuliani Sabrina</h1>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="index.html#home">Back</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Case Study Content -->
+    <main class="container project-detail fade-in">
+      <!-- Header / Hero Section -->
+      <section class="project-hero">
+        <h2>🧴 Aplikasi Smart Skincare</h2>
+        <p class="project-subtitle">
+          Klasifikasi Masalah Kulit Wajah Berbasis Machine Learning dan
+          Rekomendasi Produk Skincare
+        </p>
+        <div class="hero-image-container">
+          <img
+            src="img/p2.JPG"
+            alt="Pratinjau Aplikasi Smart Skincare"
+            class="detail-hero-img"
+          />
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="project-section">
+        <h3>Deskripsi Proyek</h3>
+        <p>
+          Aplikasi Smart Skincare merupakan aplikasi berbasis pembelajaran mesin
+          yang menggabungkan Convolutional Neural Network (CNN) untuk
+          mengklasifikasikan tujuh kategori masalah kulit wajah serta
+          Content-Based Filtering untuk merekomendasikan produk skincare
+          berdasarkan hasil klasifikasi. Dikembangkan menggunakan Streamlit,
+          aplikasi ini menyediakan antarmuka interaktif tempat pengguna dapat
+          mengunggah foto wajah, melihat prediksi kategori masalah kulit, dan
+          menjelajahi rekomendasi produk skincare yang relevan.
+        </p>
+      </section>
+
+      <!-- Problem Statement & Objective -->
+      <section class="project-section">
+        <h3>🎯 Permasalahan &amp; Tujuan Proyek</h3>
+        <ul>
+          <li>
+            <strong>Tantangan:</strong> Memilih produk skincare yang sesuai
+            sering kali sulit karena setiap individu memiliki kondisi kulit dan
+            kebutuhan perawatan yang berbeda, ditambah banyaknya variasi produk
+            di pasaran.
+          </li>
+          <li>
+            <strong>Solusi:</strong> Mengembangkan aplikasi pembelajaran mesin
+            secara menyeluruh yang mengintegrasikan model klasifikasi citra CNN
+            dan sistem rekomendasi Content-Based Filtering ke dalam antarmuka
+            web Streamlit yang interaktif.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Key Performance Metrics -->
+      <section class="project-section">
+        <h3>📊 Metrik Performa Model CNN</h3>
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th>Metrik Evaluasi</th>
+              <th>Skor Hasil</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Akurasi Pelatihan (Training Accuracy)</strong></td>
+              <td>93,97%</td>
+            </tr>
+            <tr>
+              <td><strong>Akurasi Validasi (Validation Accuracy)</strong></td>
+              <td>80,20%</td>
+            </tr>
+            <tr>
+              <td><strong>Akurasi Pengujian (Test Accuracy)</strong></td>
+              <td>79,76%</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>Rata-rata Precision / Recall / F1-score</strong>
+              </td>
+              <td>Precision: 0,82 | Recall: 0,81 | F1-score: 0,81</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Hasil yang Didapat dari Proyek -->
+      <section class="project-section">
+        <h3>✅ Hasil yang Didapat dari Proyek</h3>
+        <ul>
+          <li>
+            <strong>Aplikasi Web Klasifikasi &amp; Rekomendasi:</strong>
+            Menghasilkan prototipe aplikasi berbasis Streamlit yang mampu
+            mengklasifikasikan citra kondisi kulit wajah ke dalam 7 kategori
+            sekaligus memberikan rekomendasi produk skincare yang relevan.
+          </li>
+          <li>
+            <strong>Performa Terbaik per Kategori:</strong> Model mencatat
+            performa tertinggi pada kategori <em>Signs of Aging</em> (F1-score:
+            0,94) dan <em>Sensitive or Irritated Skin</em> (F1-score: 0,89).
+          </li>
+          <li>
+            <strong>Kategori dengan Tantangan Tertinggi:</strong> Kategori
+            <em>Dry or Dehydrated Skin</em> memperoleh F1-score terendah (0,59)
+            karena memiliki kemiripan visual yang cukup tinggi dengan kategori
+            lainnya.
+          </li>
+          <li>
+            <strong>Evaluasi Generalisasi Model:</strong> Selisih antara akurasi
+            pelatihan (93,97%) dan akurasi pengujian (79,76%) menunjukkan adanya
+            variasi performa pada data baru, sehingga hasil prediksi berfungsi
+            sebagai alat bantu prototipe dan bukan diagnosis medis.
+          </li>
+        </ul>
+      </section>
+
+      <!-- System Architecture & Workflow (1 Baris) -->
+      <section class="project-section">
+        <h3>⚙️ Alur Pengembangan</h3>
+        <div class="workflow-steps">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Pengumpulan Data</h4>
+              <p>Web Scraping (2.450 Citra &amp; 700+ Produk)</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>Preprocessing</h4>
+              <p>Resizing, Augmentasi &amp; Normalisasi</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>CNN &amp; Filtering</h4>
+              <p>Pelatihan Model &amp; Content-Based Filtering</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h4>Integrasi Aplikasi</h4>
+              <p>Deployment Antarmuka Web Streamlit</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack & Skills -->
+      <section class="project-section">
+        <h3>🛠️ Tech Stack &amp; Keahlian yang Diterapkan</h3>
+
+        <div class="skills-group">
+          <span class="group-title">Pemrograman &amp; Lingkungan Kerja:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Python</span>
+            <span class="skill-badge">Google Colab</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title">Pengolahan Data &amp; Citra:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Pandas &amp; NumPy</span>
+            <span class="skill-badge">OpenCV</span>
+            <span class="skill-badge">Image Augmentation</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title">Deep Learning &amp; Framework:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">TensorFlow</span>
+            <span class="skill-badge">Convolutional Neural Network (CNN)</span>
+            <span class="skill-badge">Content-Based Filtering</span>
+            <span class="skill-badge">Streamlit</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title">Evaluasi &amp; Visualisasi:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Matplotlib</span>
+            <span class="skill-badge">Confusion Matrix</span>
+            <span class="skill-badge">Classification Metrics</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Links Direct Buttons -->
+      <section class="project-section project-links">
+        <h3>🔗 Tautan Proyek</h3>
+        <div class="action-buttons">
+          <a
+            href="https://skincarepintar.streamlit.app/"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >🚀 Buka Aplikasi Streamlit →</a
+          >
+          <a
+            href="https://github.com/deayulianis/skincarepintar"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+            >💻 Lihat Repositori GitHub →</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Dea Yuliani Sabrina | Built with 💙</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

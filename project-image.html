@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Klasifikasi Gambar Intel CNN | Dea Yuliani Sabrina</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Dea Yuliani Sabrina</h1>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="index.html#home">Back</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Case Study Content -->
+    <main class="container project-detail fade-in">
+      <!-- Header / Hero Section -->
+      <section class="project-hero">
+        <h2>🖼️ Klasifikasi Gambar Intel CNN</h2>
+        <p class="project-subtitle">
+          Klasifikasi Pemandangan Multi-Kelas &amp; Deployment Model Deep
+          Learning (TF-Lite &amp; TFJS)
+        </p>
+        <div class="hero-image-container">
+          <img
+            src="img/p6.png"
+            alt="Pratinjau Klasifikasi Gambar Intel"
+            class="detail-hero-img"
+          />
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="project-section">
+        <h3>Deskripsi Proyek</h3>
+        <p>
+          Proyek computer vision menyeluruh yang memanfaatkan arsitektur
+          Convolutional Neural Network (CNN) kustom untuk mengklasifikasikan
+          gambar pemandangan alam ke dalam enam kategori: <em>buildings</em>,
+          <em>forest</em>, <em>glacier</em>, <em>mountain</em>, <em>sea</em>,
+          dan <em>street</em>. Alur kerja mencakup penggabungan dataset
+          otomatis, pembagian data latih-validasi-uji, pelatihan model selama 15
+          epoch, evaluasi komprehensif melalui confusion matrix, serta konversi
+          model ke berbagai format (TF-Lite dan TensorFlow.js).
+        </p>
+      </section>
+
+      <!-- Problem Statement & Objective -->
+      <section class="project-section">
+        <h3>🎯 Rumusan Masalah &amp; Tujuan Proyek</h3>
+        <ul>
+          <li>
+            <strong>Tantangan:</strong> Mengkategorikan berbagai pemandangan
+            alam dan perkotaan secara otomatis dan akurat dari data citra mentah
+            membutuhkan ekstraksi fitur yang kuat serta pengenalan pola spasial
+            yang baik.
+          </li>
+          <li>
+            <strong>Solusi &amp; Tujuan:</strong> Membangun pipeline 4 lapis
+            Conv2D dan MaxPooling yang dipadukan dengan lapisan fully connected
+            serta regularisasi Dropout, dilatih pada 11.920 citra gabungan untuk
+            mencapai performa yang baik dan siap dikemas untuk deployment.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Key Performance Metrics -->
+      <section class="project-section">
+        <h3>📊 Performa Model &amp; Metrik Evaluasi</h3>
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th>Pembagian Evaluasi</th>
+              <th>Hasil Akurasi</th>
+              <th>Loss / Detail</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Data Latih (Training Set)</strong></td>
+              <td>94,87%</td>
+              <td>Loss: 0,1539 (11.920 Citra)</td>
+            </tr>
+            <tr>
+              <td><strong>Data Validasi (Validation Set)</strong></td>
+              <td>~84,37%</td>
+              <td>Loss: 0,5487 (2.552 Citra)</td>
+            </tr>
+            <tr>
+              <td><strong>Data Uji (Test Set)</strong></td>
+              <td>85,01%</td>
+              <td>Loss: 0,4134 (2.562 Citra)</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Hasil yang Didapat -->
+      <section class="project-section">
+        <h3>✅ Hasil yang Didapat</h3>
+        <ul>
+          <li>
+            <strong>Model CNN Multi-Kelas dengan Akurasi Uji 85,01%:</strong>
+            Menghasilkan model klasifikasi citra pemandangan 6 kelas dengan
+            akurasi pengujian 85,01%, serta performa menonjol pada kategori
+            <em>forest</em> (F1-score: 0,95) dan <em>sea</em> (F1-score: 0,87).
+          </li>
+          <li>
+            <strong>Model Siap Berbagai Format Deployment:</strong> Berhasil
+            mengonversi model TensorFlow terlatih ke format SavedModel,
+            TensorFlow Lite (<code>.tflite</code>), dan TensorFlow.js sehingga
+            siap digunakan di berbagai platform.
+          </li>
+          <li>
+            <strong>Paket Artefak Terstruktur:</strong> Menghasilkan arsip zip
+            rapi yang berisi artefak model, indeks label pengujian
+            (<code>label.txt</code>), daftar dependensi, dan dokumentasi README.
+          </li>
+        </ul>
+      </section>
+
+      <!-- System Architecture & Workflow (1 Baris) -->
+      <section class="project-section">
+        <h3>⚙️ Alur Pengembangan</h3>
+        <div class="workflow-steps">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Pemuatan &amp; Penggabungan Data</h4>
+              <p>Kaggle API &amp; Penggabungan Folder</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>Preprocessing &amp; Pembagian Data</h4>
+              <p>70% Latih, 15% Validasi, 15% Uji</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>Pelatihan Model CNN</h4>
+              <p>Conv2D, Pooling, Dropout (15 Epoch)</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h4>Evaluasi &amp; Ekspor</h4>
+              <p>Confusion Matrix &amp; Konversi TF-Lite/TFJS</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack & Skills -->
+      <section class="project-section">
+        <h3>🛠️ Tech Stack &amp; Keahlian yang Diterapkan</h3>
+
+        <div class="skills-group">
+          <span class="group-title">Deep Learning &amp; Framework:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">TensorFlow / Keras</span>
+            <span class="skill-badge">Convolutional Neural Network (CNN)</span>
+            <span class="skill-badge">TF-Lite &amp; TensorFlow.js</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title">Pengolahan Citra &amp; Evaluasi:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">OpenCV &amp; Scikit-Image</span>
+            <span class="skill-badge">ImageDataGenerator (Augmentation)</span>
+            <span class="skill-badge"
+              >Confusion Matrix &amp; Classification Report</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Links Direct Button (GitHub Only) -->
+      <section class="project-section project-links">
+        <h3>🔗 Sumber Daya Proyek</h3>
+        <div class="action-buttons">
+          <a
+            href="https://github.com/deayulianis/Proyek-Klasifikasi-Gambar"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >💻 Lihat Repositori GitHub &amp; Notebook Colab →</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Dea Yuliani Sabrina | Built with 💙</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

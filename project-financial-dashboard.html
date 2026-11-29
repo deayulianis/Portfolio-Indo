@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dasbor Kinerja Keuangan &amp; Penjualan | Dea Yuliani Sabrina</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Dea Yuliani Sabrina</h1>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="index.html#home">Back</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Case Study Content -->
+    <main class="container project-detail fade-in">
+      <!-- Header / Hero Section -->
+      <section class="project-hero">
+        <h2>💰 Dasbor Kinerja Keuangan &amp; Penjualan</h2>
+        <p class="project-subtitle">
+          Dasbor Interaktif — Analisis &amp; Visualisasi Data
+        </p>
+        <div class="hero-image-container">
+          <img
+            src="img/d1.png"
+            alt="Pratinjau Dasbor Kinerja Keuangan & Penjualan"
+            class="detail-hero-img"
+          />
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="project-section">
+        <h3>Deskripsi Proyek</h3>
+        <p>
+          Memproses 700 transaksi (2013–2014) ke dalam dasbor analitik
+          interaktif untuk memantau tren pendapatan, profitabilitas produk, dan
+          segmentasi pelanggan secara waktu nyata (<em>real time</em>).
+        </p>
+      </section>
+
+      <!-- Problem Statement & Objective -->
+      <section class="project-section">
+        <h3>🎯 Permasalahan &amp; Tujuan</h3>
+        <ul>
+          <li>
+            <strong>Permasalahan:</strong> Data transaksi mentah yang tidak
+            terstruktur menyulitkan para eksekutif untuk mengidentifikasi produk
+            dengan pendapatan tinggi namun margin keuntungan yang tipis.
+          </li>
+          <li>
+            <strong>Tujuan:</strong> Merancang model data relasional dan dasbor
+            terpusat untuk analisis multidimensi yang mencakup segmen pelanggan,
+            wilayah geografis, produk, dan tingkat diskon.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Key Performance Metrics (Table) -->
+      <section class="project-section">
+        <h3>📊 Metrik Kinerja Utama</h3>
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th>Metrik</th>
+              <th>Hasil</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Total Pendapatan</strong></td>
+              <td>Rp146,24M</td>
+            </tr>
+            <tr>
+              <td><strong>Laba Kotor</strong></td>
+              <td>Rp48,90M (Margin: 33,4%)</td>
+            </tr>
+            <tr>
+              <td><strong>Total Order / Unit</strong></td>
+              <td>700 Order (1.125.788 Unit)</td>
+            </tr>
+            <tr>
+              <td><strong>Rata-rata Nilai Pesanan</strong></td>
+              <td>Rp208.919</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Key Strategic Insights -->
+      <section class="project-section">
+        <h3>💡 Hasil Analisis</h3>
+        <ul>
+          <li>
+            <strong>Anomali Profitabilitas:</strong> Produk Carretera
+            menghasilkan margin keuntungan tertinggi (85,00%) meskipun
+            pendapatannya tergolong moderat. Sebaliknya, VTT mencatatkan
+            pendapatan yang tinggi (Rp50,63 juta) namun memiliki margin terendah
+            (16,67%).
+          </li>
+          <li>
+            <strong>Mesin Pendapatan:</strong> Segmen pemerintah merupakan
+            pendorong pasar terbesar (~40% dari penjualan), dengan Amerika
+            Serikat sebagai kontributor geografis utama.
+          </li>
+          <li>
+            <strong>Tren Musim:</strong> Penjualan dan laba kotor puncak terjadi
+            di bulan Oktober, menetapkan benchmark kunci untuk perencanaan
+            inventaris dan penjadwalan kampanye pemasaran.
+          </li>
+        </ul>
+      </section>
+
+      <!-- System Architecture & Workflow -->
+      <section class="project-section">
+        <h3>⚙️ Arsitektur Sistem &amp; Alur Kerja</h3>
+        <div class="workflow-steps">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Data Transaksi Mentah</h4>
+              <p>700 Data (2013–2014)</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>ETL &amp; Pembersihan Data</h4>
+              <p>Excel &amp; Persiapan Data</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>Metrik Relasional</h4>
+              <p>Logika Pivot &amp; DAX</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h4>Tampilan Visual &amp; Slicer</h4>
+              <p>Dasbor Eksekutif</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack & Skills -->
+      <section class="project-section">
+        <h3>🛠️ Tech Stack &amp; Keahlian yang Diterapkan</h3>
+
+        <div class="skills-group">
+          <span class="group-title">Analisis &amp; Visualisasi</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Microsoft Excel</span>
+            <span class="skill-badge">Pivot Tables &amp; Charts</span>
+            <span class="skill-badge">Dynamic Slicers</span>
+            <span class="skill-badge">Waterfall Chart</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title">Kapabilitas</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Financial Analysis</span>
+            <span class="skill-badge">Data Modeling</span>
+            <span class="skill-badge">ETL &amp; Data Cleaning</span>
+            <span class="skill-badge">Dashboard UI/UX</span>
+            <span class="skill-badge">Insight Generation</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Links Direct Buttons -->
+      <section class="project-section project-links">
+        <h3>🔗 Tautan Proyek</h3>
+        <div class="action-buttons">
+          <a
+            href="https://lnkd.in/p/gZVMqxrc"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >🎬 Tonton Video Demo →</a
+          >
+          <a
+            href="https://github.com/deayulianis/Financial-Sales-Performance-Dashboard"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+            >💻 Repositori GitHub →</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Dea Yuliani Sabrina | Built with 💙</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

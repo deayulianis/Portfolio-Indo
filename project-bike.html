@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analisis Data Bike Sharing | Dea Yuliani Sabrina</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Dea Yuliani Sabrina</h1>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="index.html#home">Back</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Case Study Content -->
+    <main class="container project-detail fade-in">
+      <!-- Header / Hero Section -->
+      <section class="project-hero">
+        <h2>🚲 Analisis Data Bike Sharing</h2>
+        <p class="project-subtitle">
+          Exploratory Data Analysis &amp; Visualisasi Data pada Pola Penyewaan
+          Sepeda Harian dan per Jam
+        </p>
+        <div class="hero-image-container">
+          <img
+            src="img/p8.png"
+            alt="Pratinjau Analisis Data Bike Sharing"
+            class="detail-hero-img"
+          />
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="project-section">
+        <h3>Deskripsi Proyek</h3>
+        <p>
+          Proyek Exploratory Data Analysis (EDA) menyeluruh yang mengkaji
+          dataset Bike Sharing dengan data per jam (17.379 baris) dan data
+          harian (731 baris). Alur kerja mencakup data wrangling (pemeriksaan
+          missing value dan duplikasi, penyesuaian format tanggal, serta
+          penghapusan kolom redundan), analisis statistik eksploratif,
+          penggabungan data, dan visualisasi eksplanatif menggunakan Matplotlib
+          serta Seaborn untuk menjawab pertanyaan bisnis terkait pola jam sibuk
+          dan pengaruh musim.
+        </p>
+      </section>
+
+      <!-- Problem Statement & Objective -->
+      <section class="project-section">
+        <h3>🎯 Pertanyaan Bisnis &amp; Tujuan Proyek</h3>
+        <ul>
+          <li>
+            <strong>Pertanyaan Bisnis:</strong> Bagaimana variasi jumlah
+            penyewaan sepeda sepanjang hari? Bagaimana pengaruh musim terhadap
+            total penyewaan sepeda?
+          </li>
+          <li>
+            <strong>Tujuan:</strong> Menganalisis tren penyewaan per jam pada
+            pengguna kasual dan terdaftar, mengevaluasi dampak musim terhadap
+            permintaan pengguna, serta menyajikan visualisasi yang jelas untuk
+            kebutuhan perencanaan operasional.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Key Performance Metrics / Analysis Results -->
+      <section class="project-section">
+        <h3>📊 Temuan Utama Data</h3>
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th>Kategori Analisis</th>
+              <th>Temuan &amp; Hasil Utama</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Tren per Jam (Jam Sibuk Komuter)</strong></td>
+              <td>
+                Permintaan tertinggi terjadi pada jam berangkat pagi
+                (07.00–09.00) dan pulang sore (17.00–19.00), dengan puncak di
+                pukul 17.00–18.00 (rata-rata 372 pengguna).
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Pengaruh Musim</strong></td>
+              <td>
+                Musim gugur mencatat rata-rata penyewaan tertinggi, diikuti
+                musim panas, sedangkan musim semi dan musim dingin mencatat
+                penyewaan terendah akibat kondisi cuaca yang kurang mendukung.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Hari Kerja vs. Hari Libur</strong></td>
+              <td>
+                Pengguna terdaftar mendominasi hari kerja untuk mobilitas rutin,
+                sementara pengguna kasual meningkat pada akhir pekan atau hari
+                libur untuk rekreasi.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Hasil yang Didapat -->
+      <section class="project-section">
+        <h3>✅ Hasil yang Didapat</h3>
+        <ul>
+          <li>
+            <strong>Pemetaan Pola Waktu &amp; Musim Penyewaan:</strong>
+            Menghasilkan analisis dan visualisasi yang menunjukkan lonjakan
+            penyewaan pada jam komuter (puncak pukul 17.00–18.00 dengan
+            rata-rata 372 pengguna) serta perbedaan tingkat penyewaan antar
+            musim (tertinggi pada musim gugur dan panas).
+          </li>
+          <li>
+            <strong>Perbedaan Perilaku Pengguna &amp; Dampak Cuaca:</strong>
+            Mengidentifikasi bahwa pengguna terdaftar lebih banyak menyewa pada
+            hari kerja, pengguna kasual meningkat saat akhir pekan/libur, serta
+            cuaca cerah dan suhu yang nyaman mendorong jumlah penyewaan lebih
+            tinggi dibandingkan cuaca buruk.
+          </li>
+        </ul>
+      </section>
+
+      <!-- System Architecture & Workflow (1 Baris) -->
+      <section class="project-section">
+        <h3>⚙️ Alur Analisis</h3>
+        <div class="workflow-steps">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Data Wrangling</h4>
+              <p>Pengumpulan, Pemeriksaan &amp; Pembersihan Data</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>Eksplorasi EDA</h4>
+              <p>Ringkasan Statistik &amp; Analisis Pengelompokan</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>Penggabungan Data</h4>
+              <p>Menggabungkan Data Harian &amp; per Jam</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h4>Visualisasi</h4>
+              <p>Grafik Garis &amp; Batang via Seaborn/Matplotlib</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack & Skills -->
+      <section class="project-section">
+        <h3>🛠️ Tech Stack &amp; Keahlian yang Diterapkan</h3>
+
+        <div class="skills-group">
+          <span class="group-title">Analisis Data &amp; Wrangling:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Python</span>
+            <span class="skill-badge">Pandas</span>
+            <span class="skill-badge">NumPy</span>
+            <span class="skill-badge">Data Cleaning &amp; Formatting</span>
+            <span class="skill-badge">Data Merging</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title"
+            >Exploratory Data Analysis &amp; Visualisasi:</span
+          >
+          <div class="tags-wrapper">
+            <span class="skill-badge">Matplotlib</span>
+            <span class="skill-badge">Seaborn</span>
+            <span class="skill-badge">Statistical EDA</span>
+            <span class="skill-badge">Explanatory Data Analysis</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Links Direct Buttons -->
+      <section class="project-section project-links">
+        <h3>🔗 Tautan Proyek</h3>
+        <div class="action-buttons">
+          <a
+            href="https://deayulianisabrina.streamlit.app/"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >🚀 Buka Aplikasi Streamlit →</a
+          >
+          <a
+            href="https://github.com/deayulianis/Proyek-Analisis-Data-Peminjaman-Sepeda"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+            >💻 Lihat Repositori GitHub →</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Dea Yuliani Sabrina | Built with 💙</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

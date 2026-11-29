@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistem Rekomendasi Film | Dea Yuliani Sabrina</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Dea Yuliani Sabrina</h1>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="index.html#home">Back</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Case Study Content -->
+    <main class="container project-detail fade-in">
+      <!-- Header / Hero Section -->
+      <section class="project-hero">
+        <h2>🎥 Sistem Rekomendasi Film</h2>
+        <p class="project-subtitle">
+          Collaborative Filtering &amp; Content-Based Filtering Menggunakan
+          Dataset MovieLens
+        </p>
+        <div class="hero-image-container">
+          <img
+            src="img/4.png"
+            alt="Pratinjau Sistem Rekomendasi Film"
+            class="detail-hero-img"
+          />
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="project-section">
+        <h3>Deskripsi Proyek</h3>
+        <p>
+          Sistem rekomendasi berbasis pembelajaran mesin yang dibangun menggunakan
+          dataset MovieLens untuk membantu pengguna menemukan film yang relevan
+          berdasarkan preferensi pribadi dan pola rating komunitas. Proyek ini
+          menerapkan pendekatan ganda menggunakan Collaborative Filtering (Matrix
+          Factorization / SVD) dan Content-Based Filtering (Cosine Similarity
+          berdasarkan metadata/genre film) untuk meningkatkan kepuasan dan
+          keterlibatan pengguna.
+        </p>
+      </section>
+
+      <!-- Problem Statement & Objective -->
+      <section class="project-section">
+        <h3>🎯 Pemahaman Bisnis &amp; Tujuan Proyek</h3>
+        <ul>
+          <li>
+            <strong>Rumusan Masalah:</strong> Bagaimana merekomendasikan film
+            secara otomatis sesuai preferensi tiap pengguna, menangkap pola
+            preferensi dari riwayat rating, serta menyarankan film relevan yang
+            belum ditonton?
+          </li>
+          <li>
+            <strong>Solusi &amp; Tujuan:</strong> Membangun model personalisasi
+            otomatis yang memanfaatkan riwayat rating pengguna untuk membentuk
+            preferensi genre dengan menerapkan Collaborative Filtering (SVD) dan
+            Content-Based Filtering berbasis metadata film.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Dataset Information -->
+      <section class="project-section">
+        <h3>📁 Analisis Dataset (MovieLens)</h3>
+        <ul>
+          <li>
+            <strong>movies.csv:</strong> 9.742 film unik pada 20 genre berbeda
+            (seperti Action, Drama, Comedy) dengan format terpisah tanda pipa.
+          </li>
+          <li>
+            <strong>ratings.csv:</strong> Total 100.836 rating dari 610
+            pengguna unik yang mencakup 9.724 film yang diberi rating.
+          </li>
+          <li>
+            <strong>tags.csv:</strong> 3.683 tag kata kunci dari 58 pengguna
+            pada 1.572 film unik.
+          </li>
+          <li>
+            <strong>links.csv:</strong> Identifier eksternal IMDb dan TMDb yang
+            terhubung pada seluruh 9.742 film.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Key Performance Metrics -->
+      <section class="project-section">
+        <h3>📊 Evaluasi &amp; Metrik Performa</h3>
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th>Pendekatan / Model</th>
+              <th>Metrik Evaluasi &amp; Hasil</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Collaborative Filtering (SVD)</strong></td>
+              <td>
+                RMSE: ~0,8732 | MAE: ~0,671 (Estimasi rating cukup akurat)
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Content-Based Filtering</strong></td>
+              <td>Precision@10: 0,0 | Recall@10: 0,0 | NDCG@10: 0,0*</td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="font-size: 0.85rem; color: #64748b; margin-top: 8px">
+          <em
+            >*Catatan: Skor 0,0 menunjukkan adanya potensi sparsitas data di
+            mana pengguna memiliki jumlah rating terbatas atau pilihan genre yang
+            sangat beragam, sehingga menjadi catatan untuk pengembangan
+            selanjutnya.</em
+          >
+        </p>
+      </section>
+
+      <!-- Hasil yang Didapat dari Proyek -->
+      <section class="project-section">
+        <h3>✅ Hasil yang Didapat dari Proyek</h3>
+        <ul>
+          <li>
+            <strong>Model Rekomendasi Ganda (SVD &amp; Content-Based):</strong>
+            Menghasilkan prototipe sistem rekomendasi film yang menggabungkan
+            prediksi rating berbasis SVD (RMSE ~0,8732 dan MAE ~0,671) serta
+            pencocokan kemiripan konten berbasis genre menggunakan Cosine
+            Similarity.
+          </li>
+          <li>
+            <strong>Eksplorasi &amp; Evaluasi Dataset Skala Menengah:</strong>
+            Berhasil mengolah dan mengevaluasi dataset MovieLens berisi 100.836
+            rating dan 9.742 film menggunakan metrik prediksi error (RMSE, MAE)
+            serta metrik peringkat (Precision@10, Recall@10, dan NDCG@10).
+          </li>
+        </ul>
+      </section>
+
+      <!-- System Architecture & Workflow (1 Baris) -->
+      <section class="project-section">
+        <h3>⚙️ Alur Pengembangan</h3>
+        <div class="workflow-steps">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Eksplorasi Data</h4>
+              <p>Analisis Movies, Ratings &amp; Tags MovieLens</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>Collaborative SVD</h4>
+              <p>Matrix Factorization &amp; Metrik Error</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>Content Filtering</h4>
+              <p>Cosine Similarity &amp; Pencocokan Genre</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h4>Peringkat &amp; Evaluasi</h4>
+              <p>Evaluasi Precision, Recall &amp; NDCG@10</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack & Skills -->
+      <section class="project-section">
+        <h3>🛠️ Tech Stack &amp; Keahlian yang Diterapkan</h3>
+
+        <div class="skills-group">
+          <span class="group-title">Algoritma Rekomendasi:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Collaborative Filtering (SVD)</span>
+            <span class="skill-badge">Content-Based Filtering</span>
+            <span class="skill-badge">Cosine Similarity</span>
+            <span class="skill-badge">Matrix Factorization</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title">Pengolahan Data &amp; Evaluasi:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Python</span>
+            <span class="skill-badge">Pandas &amp; NumPy</span>
+            <span class="skill-badge">RMSE &amp; MAE</span>
+            <span class="skill-badge">Precision@K &amp; NDCG@K</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Links Direct Button (GitHub Only) -->
+      <section class="project-section project-links">
+        <h3>🔗 Sumber Daya Proyek</h3>
+        <div class="action-buttons">
+          <a
+            href="https://github.com/deayulianis/Sistem-Rekomendasi-Movie"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >💻 Lihat Repositori GitHub &amp; Notebook →</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Dea Yuliani Sabrina | Built with 💙</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prediksi Diabetes Machine Learning | Dea Yuliani Sabrina</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Dea Yuliani Sabrina</h1>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="index.html#home">Back</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Case Study Content -->
+    <main class="container project-detail fade-in">
+      <!-- Header / Hero Section -->
+      <section class="project-hero">
+        <h2>🏥 Prediksi Diabetes Machine Learning</h2>
+        <p class="project-subtitle">
+          Deteksi Risiko Kesehatan Dini Menggunakan Model Klasifikasi (Logistic
+          Regression, Random Forest, &amp; XGBoost)
+        </p>
+        <div class="hero-image-container">
+          <img
+            src="img/p5.JPG"
+            alt="Pratinjau Prediksi Diabetes"
+            class="detail-hero-img"
+          />
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="project-section">
+        <h3>Deskripsi Proyek</h3>
+        <p>
+          Diabetes melitus merupakan kondisi kronis yang berdampak pada jutaan
+          orang di seluruh dunia. Proyek pembelajaran mesin ini menganalisis
+          dataset medis komprehensif berisi 100.000 data pasien pada 9 variabel
+          klinis (termasuk BMI, kadar HbA1c, dan kadar glukosa darah) untuk
+          mendukung deteksi risiko dini, mengurangi komplikasi kesehatan, serta
+          membantu pengambilan keputusan medis.
+        </p>
+      </section>
+
+      <!-- Problem Statement & Objective -->
+      <section class="project-section">
+        <h3>🎯 Rumusan Masalah &amp; Tujuan Proyek</h3>
+        <ul>
+          <li>
+            <strong>Rumusan Masalah:</strong> Bagaimana variasi prevalensi
+            diabetes pada berbagai kelompok usia dan jenis kelamin? Apa saja
+            perbedaan rata-rata BMI, glukosa darah, dan HbA1c antara kelompok
+            penderita diabetes dan non-diabetes? Fitur klinis mana yang paling
+            berpengaruh dalam memprediksi kemungkinan diabetes?
+          </li>
+          <li>
+            <strong>Tujuan &amp; Solusi:</strong> Menganalisis distribusi
+            demografi dan fitur klinis utama melalui Exploratory Data Analysis
+            (EDA), kemudian melatih serta mengevaluasi model klasifikasi
+            non-linear (Logistic Regression, Random Forest, dan XGBoost) untuk
+            mengoptimalkan akurasi prediksi dan mengidentifikasi feature
+            importance utama.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Key Performance Metrics -->
+      <section class="project-section">
+        <h3>📊 Performa Model &amp; Metrik Evaluasi</h3>
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th>Model Klasifikasi</th>
+              <th>Train Accuracy</th>
+              <th>Test Accuracy</th>
+              <th>Train F1-Score</th>
+              <th>Test F1-Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Logistic Regression</strong></td>
+              <td>96,36%</td>
+              <td>96,65%</td>
+              <td>71,55%</td>
+              <td>72,77%</td>
+            </tr>
+            <tr>
+              <td><strong>Random Forest</strong></td>
+              <td>97,47%</td>
+              <td>97,76%</td>
+              <td>80,00%</td>
+              <td>81,87%</td>
+            </tr>
+            <tr>
+              <td><strong>XGBoost Classifier</strong></td>
+              <td>97,50%</td>
+              <td>97,73%</td>
+              <td>80,30%</td>
+              <td>81,73%</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Hasil yang Didapat dari Proyek -->
+      <section class="project-section">
+        <h3>✅ Hasil yang Didapat dari Proyek</h3>
+        <ul>
+          <li>
+            <strong>Model Klasifikasi Berperforma Tinggi:</strong> Menghasilkan
+            model prediksi risiko diabetes pada 100.000 data pasien dengan
+            akurasi pengujian tertinggi pada
+            <strong>Random Forest (97,76%, F1-score 81,87%)</strong> dan
+            <strong>XGBoost (97,73%, F1-score 81,73%)</strong>.
+          </li>
+          <li>
+            <strong>Identifikasi Indikator Klinis Utama:</strong> Menemukan
+            bahwa kadar HbA1c, kadar glukosa darah, dan BMI merupakan indikator
+            utama yang paling memengaruhi hasil prediksi model.
+          </li>
+          <li>
+            <strong>Performa Konsisten pada Data Uji:</strong> Seluruh model
+            menunjukkan hasil yang stabil antara data latih dan data uji tanpa
+            indikasi overfitting berlebih, sehingga cukup andal untuk diuji coba
+            pada data pasien baru.
+          </li>
+        </ul>
+      </section>
+
+      <!-- System Architecture & Workflow (1 Baris) -->
+      <section class="project-section">
+        <h3>⚙️ Alur Pengembangan</h3>
+        <div class="workflow-steps">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Pemahaman Data</h4>
+              <p>Analisis 100 Ribu Data &amp; 9 Variabel</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>Eksplorasi EDA</h4>
+              <p>Analisis Demografi &amp; Fitur Klinis</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>Pelatihan Model</h4>
+              <p>Logistic Regression, RF &amp; XGBoost</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h4>Evaluasi &amp; Hasil</h4>
+              <p>Akurasi, F1-Score &amp; Feature Importance</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack & Skills -->
+      <section class="project-section">
+        <h3>🛠️ Tech Stack &amp; Keahlian yang Diterapkan</h3>
+
+        <div class="skills-group">
+          <span class="group-title">Model Machine Learning:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Random Forest Classifier</span>
+            <span class="skill-badge">XGBoost Classifier</span>
+            <span class="skill-badge">Logistic Regression</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title">Data Science &amp; Evaluasi:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Python</span>
+            <span class="skill-badge">Exploratory Data Analysis (EDA)</span>
+            <span class="skill-badge">Feature Importance Analysis</span>
+            <span class="skill-badge">Accuracy &amp; F1-Score Metrics</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Links Direct Button (GitHub Only) -->
+      <section class="project-section project-links">
+        <h3>🔗 Sumber Daya Proyek</h3>
+        <div class="action-buttons">
+          <a
+            href="https://github.com/deayulianis/Prediksi-Diabetes/tree/main"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >💻 Lihat Repositori GitHub &amp; Notebook →</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Dea Yuliani Sabrina | Built with 💙</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

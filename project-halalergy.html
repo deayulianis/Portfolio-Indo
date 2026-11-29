@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Halalergy: Aplikasi Analisis Label Makanan Berbasis AI | Dea Yuliani
+      Sabrina
+    </title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Dea Yuliani Sabrina</h1>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="index.html#home">Back</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Case Study Content -->
+    <main class="container project-detail fade-in">
+      <!-- Header / Hero Section -->
+      <section class="project-hero">
+        <h2>📱 Halalergy: Aplikasi Analisis Label Makanan Berbasis AI</h2>
+        <p class="project-subtitle">
+          Sistem Identifikasi Alergen dan Halal Berbasis Android (Skripsi)
+        </p>
+        <div class="hero-image-container">
+          <img
+            src="img/2.png"
+            alt="Pratinjau Aplikasi Halalergy"
+            class="detail-hero-img"
+          />
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="project-section">
+        <h3>Deskripsi Proyek</h3>
+        <p>
+          Merancang aplikasi Android berbasis AI menyeluruh
+          (<em>end-to-end</em>) yang mengekstrak daftar bahan dari foto kemasan
+          makanan menggunakan Tesseract OCR (LSTM), memproses teks melalui NLP
+          &amp; RapidFuzz (ambang batas &ge;80), serta mencocokkan istilah
+          tersebut dengan Basis Pengetahuan (<em>Knowledge Base</em>)
+          terstruktur secara waktu nyata (<em>real-time</em>) melalui Flask REST
+          API.
+        </p>
+      </section>
+
+      <!-- Problem Statement & Objective -->
+      <section class="project-section">
+        <h3>🎯 Permasalahan &amp; Tujuan</h3>
+        <ul>
+          <li>
+            <strong>Permasalahan:</strong> Informasi bahan pada kemasan makanan
+            sering kali panjang, menggunakan istilah kimia yang rumit, dan hanya
+            tersedia dalam bentuk teks cetak fisik, sehingga menyulitkan
+            identifikasi cepat terhadap alergen maupun status kehalalan produk.
+          </li>
+          <li>
+            <strong>Tujuan:</strong> Membangun sistem yang dapat
+            mengidentifikasi alergen dan menentukan status kehalalan produk
+            makanan secara otomatis berdasarkan informasi yang terdapat pada
+            kemasan.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Key Technical Performance & Metrics -->
+      <section class="project-section">
+        <h3>📊 Kinerja &amp; Metrik Teknis Utama</h3>
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th>Metrik</th>
+              <th>Hasil</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Dataset Evaluasi OCR</strong></td>
+              <td>50 Gambar Kemasan Makanan di Dunia Nyata</td>
+            </tr>
+            <tr>
+              <td><strong>Akurasi OCR Puncak</strong></td>
+              <td>94,18% (Tesseract LSTM Engine)</td>
+            </tr>
+            <tr>
+              <td><strong>Ambang Batas Fuzzy Matching</strong></td>
+              <td>&ge;80% Kemiripan (RapidFuzz extractOne)</td>
+            </tr>
+            <tr>
+              <td><strong>Arsitektur Sistem</strong></td>
+              <td>RESTful API (Backend Flask + Aplikasi Mobile Flutter)</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Hasil yang Didapat -->
+      <section class="project-section">
+        <h3>✅ Hasil yang Didapat</h3>
+        <ul>
+          <li>
+            <strong>Aplikasi Android Terintegrasi Backend:</strong> Berhasil
+            membangun aplikasi Android menggunakan Flutter yang terhubung dengan
+            Flask REST API, mencakup pengambilan dan pemotongan gambar,
+            pemrosesan OCR, pencocokan bahan, hingga tampilan hasil analisis dan
+            riwayat pemeriksaan.
+          </li>
+          <li>
+            <strong>Identifikasi Alergen &amp; Status Halal:</strong> Berhasil
+            menerapkan NLP dan RapidFuzz dengan ambang batas kemiripan &ge;80%
+            untuk mencocokkan daftar bahan hasil ekstraksi dengan Knowledge Base
+            guna membantu mendeteksi potensi alergen dan informasi status
+            kehalalan produk.
+          </li>
+          <li>
+            <strong>Ekstraksi Teks Kemasan Berbasis OCR:</strong> Berhasil
+            mengembangkan fitur OCR menggunakan Tesseract LSTM untuk membaca
+            komposisi bahan dari foto label kemasan makanan dengan akurasi
+            puncak 94,18% pada pengujian sampel gambar.
+          </li>
+        </ul>
+      </section>
+
+      <!-- System Architecture & Workflow (1 Baris) -->
+      <section class="project-section">
+        <h3>⚙️ Arsitektur Sistem &amp; Alur Kerja</h3>
+        <div class="workflow-steps">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Aplikasi Android Flutter</h4>
+              <p>Pengambilan &amp; Crop Gambar</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>Flask REST API</h4>
+              <p>Tesseract OCR (LSTM)</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>NLP &amp; RapidFuzz</h4>
+              <p>Fuzzy Matching (&ge;80%)</p>
+            </div>
+          </div>
+          <div class="step-arrow">➔</div>
+          <div class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h4>Knowledge Base</h4>
+              <p>Tampilan Hasil &amp; Riwayat</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack & Skills -->
+      <section class="project-section">
+        <h3>🛠️ Tech Stack &amp; Keahlian yang Diterapkan</h3>
+
+        <div class="skills-group">
+          <span class="group-title">Pipeline AI &amp; NLP:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Tesseract OCR (LSTM)</span>
+            <span class="skill-badge">RapidFuzz</span>
+            <span class="skill-badge">Text Cleaning &amp; Normalization</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title">Backend &amp; API:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Python 3.10</span>
+            <span class="skill-badge">Flask REST API</span>
+            <span class="skill-badge">Knowledge Base Terstruktur</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title">Pengembangan Mobile:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">Flutter</span>
+            <span class="skill-badge">Dart</span>
+            <span class="skill-badge">Image Manipulation (Crop/Rotate)</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <span class="group-title">Kapabilitas Inti:</span>
+          <div class="tags-wrapper">
+            <span class="skill-badge">System Architecture Design</span>
+            <span class="skill-badge">Computer Vision (OCR)</span>
+            <span class="skill-badge">Fuzzy Logic</span>
+            <span class="skill-badge">End-to-End System Integration</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Links Direct Buttons -->
+      <section class="project-section project-links">
+        <h3>🔗 Tautan Proyek</h3>
+        <div class="action-buttons">
+          <a
+            href="https://www.linkedin.com/feed/update/urn:li:activity:7514567981037727744/"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >🎬 Tonton Video Demo Mobile →</a
+          >
+          <a
+            href="https://github.com/deayulianis/halalergy-backend"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+            >💻 Lihat Repositori GitHub &amp; Kode API →</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Dea Yuliani Sabrina | Built with 💙</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
